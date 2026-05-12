@@ -1,0 +1,26 @@
+<section class="documents-list">
+  <div class="header-row">
+  <h2>Document Status
+  </h2>
+</div>
+  <table>
+    <thead>
+      <tr>
+        <th>S.NO</th>
+        <th>Aadhar Number</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of documents(); index as i">
+        <td>{{i+1}}</td>
+        <td>{{ item.aadharNumber }}</td>
+        <td>{{ item.status }}</td>
+        <td>
+          <button *ngIf="item?.usertask" type="button" (click)="performAction(item)">Usertask</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</section>

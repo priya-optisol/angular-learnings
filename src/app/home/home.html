@@ -1,0 +1,26 @@
+  <div class="f3">
+    <h1 class="formHead">Upload Aadhar</h1>
+    <form [formGroup]="uploadForm" (ngSubmit)="submit()">
+      <div>
+        <input class="inputForm" type="text" formControlName="aadharNumber" placeholder="Enter Aadhar Number">
+        <small *ngIf="uploadForm.get('aadharNumber')?.touched && uploadForm.get('aadharNumber')?.errors?.['pattern']" class="errText">
+          Only numbers are allowed.
+        </small>
+        <small *ngIf="uploadForm.get('aadharNumber')?.touched && uploadForm.get('aadharNumber')?.errors?.['required']" class="errText">
+          Aadhar number is required.
+        </small>
+      </div>
+      <br>
+      <div class="file-upload-wrapper">
+        <input #fileInput class="file-input" type="file" (change)="onFileChange($event)">
+        <span class="file-name-text" *ngIf="selectedFileName; else noFile">
+          {{ selectedFileName }}
+        </span>
+        <ng-template #noFile>
+          <span class="file-name-text placeholder">No file chosen</span>
+        </ng-template>
+      </div>
+      <br>
+      <button class="submit-btn" type="submit" [disabled]="uploadForm.invalid">Submit</button>
+    </form>
+  </div>

@@ -1,0 +1,165 @@
+/* You can add global styles to this file, and also import other style files */
+* {
+    box-sizing: border-box;
+}   
+.first {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(to left, black, rgb(177, 232, 110));
+    /* background-color: blueviolet; */
+}
+
+.f1 {
+    width: 100%;
+    height: 12vh;
+    background-color: rgb(4, 49, 5);
+    position: fixed;
+    left: 0vw;
+    top: 0vh;
+    color: whitesmoke;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    z-index: 1000;
+}
+
+.heading {
+    padding-left: 20px;
+}
+.errText {
+    display: block;
+    color: #b00020;
+    font-size: 1rem;
+    height: 1.2rem; /* Reserves exactly one line of space */
+    margin-top: 2px;
+    width: 91%;
+    text-align: left;
+}
+.f3, .inputForm {
+    box-sizing: border-box;
+}
+.f3 {
+    background-color: hsla(87, 69%, 97%, 0.2);
+    width: 40vw;
+    min-height: 50vh; /* Changed from height */
+    position: absolute;
+    top: 30vh;
+    left: 25vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0; /* Added padding instead of center justification */
+    border: solid gray 2px;
+    border-radius: 2px;
+}
+
+
+.f4 {
+    width: 20vw;
+    height: 12vh;
+    position: absolute;
+    top: 1vh;
+    right: 10vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: whitesmoke;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(0, 19, 1);
+    color: #fff;
+
+}
+
+.inputForm:focus {
+    border: 2px solid #f1f2f3;
+    /* Change color to blue */
+    outline: none;
+    /* Removes the default browser 'glow' */
+    box-shadow: 0 0 5px #f1f2f3(0, 123, 255, 0.5);
+    /* Optional: Adds a soft glow */
+}
+
+.inputForm {
+    margin: 2px;
+    padding: 10px;
+    border: 2px solid #f1f2f3;
+    width: 300px;
+    border-radius: 8px;
+}
+
+/* Submit Button Styling */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.submit-btn:hover:not(:disabled) {
+    background-color: #218838;
+}
+
+/* Disabled State Styles */
+.submit-btn:disabled {
+    /* background-color: #c8e6c9; */
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.file-input {
+    width: 100%;
+}
+
+.file-input::file-selector-button {
+    width: 100%;
+    /* Expands to full width */
+    padding: 15px;
+    /* Increases height/hit area */
+    margin-bottom: 10px;
+    border: 2px solid #f1f2f3;
+    /* Gives it a "drop zone" look */
+    background-color: #fff;
+    color: black;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.file-input::file-selector-button:hover {
+    background-color: gray;
+    color: #fff;
+}
+
+.formHead {
+    color: whitesmoke;
+}
+
+
+/* Style for the selected file name */
+.file-name-text {
+    font-size: 14px;
+    color: whitesmoke;
+    font-style: italic;
+    max-width: 400px;
+    display: block;
+}
+
+.placeholder {
+    color: whitesmoke;
+}
+
+.hidden-input {
+    display: none;
+}

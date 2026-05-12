@@ -1,0 +1,76 @@
+:host {
+  display: block;
+  padding: 1.5rem;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+.documents-list {
+  max-width: 900px;
+  margin: 83px auto;
+  background: #fff;
+  border: 1px solid #e1e8f0;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+  padding: 1.5rem;
+}
+
+.documents-list h2 {
+  margin: 0 0 1rem;
+  font-size: 1.45rem;
+  letter-spacing: 0.01em;
+  color: rgb(4, 49, 5);
+}
+
+.documents-list table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 320px;
+}
+
+.documents-list thead {
+  background: rgb(4, 49, 5);
+  color: #fff;
+}
+
+.documents-list th,
+.documents-list td {
+  text-align: left;
+  padding: 0.95rem 1rem;
+  border-bottom: 1px solid #e8edf2;
+}
+
+.documents-list th {
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+}
+
+.documents-list tbody tr:hover {
+  background: #f7fafd;
+}
+
+.documents-list button {
+  background: rgb(4, 49, 5);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.55rem 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.documents-list button:hover {
+  background: rgb(7, 80, 9);
+}
+
+@media (max-width: 720px) {
+  .documents-list {
+    padding: 1rem;
+  }
+
+  .documents-list th,
+  .documents-list td {
+    padding: 0.75rem 0.8rem;
+  }
+}
